@@ -101,6 +101,8 @@ With the configuration below you should obtain numbers close to the results tabl
 .
 ├── Pneumonia_DL.ipynb     # the full experiment (Colab)
 ├── README.md              # this file
+├──Pneumonia_Detection_UrsuMihai.pdf
+├──Pneumonia_Detection_UrsuMihai.pptx
 ```
  
 Trained weights (`best_model.pt`, `best_model_ft.pt`) are created by the notebook and are not stored in the repository.
@@ -124,13 +126,4 @@ Python 3 on Google Colab, PyTorch, torchvision, torchmetrics, scikit-learn, kagg
  
 ---
  
-## References
- 
-1. D. S. Kermany et al. Identifying medical diagnoses and treatable diseases by image-based deep learning. *Cell*, 172(5):1122–1131, 2018.
-2. G. Huang, Z. Liu, L. van der Maaten, K. Q. Weinberger. Densely connected convolutional networks. *CVPR*, 2017.
-3. P. Rajpurkar et al. CheXNet: Radiologist-level pneumonia detection on chest X-rays with deep learning. arXiv:1711.05225, 2017.
-4. R. R. Selvaraju et al. Grad-CAM: Visual explanations from deep networks via gradient-based localization. *ICCV*, 2017.
-5. J. R. Zech et al. Variable generalization performance of a deep learning model to detect pneumonia in chest radiographs. *PLOS Medicine*, 15(11):e1002683, 2018.
-6. A. J. DeGrave, J. D. Janizek, S.-I. Lee. AI for radiographic COVID-19 detection selects shortcuts over signal. *Nature Machine Intelligence*, 3:610–619, 2021.
- 
- 
+
